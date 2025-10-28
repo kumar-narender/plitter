@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyTorch
+*.pth
+*.pt
+*.onnx
+*.torchscript
+
+# YOLO runs and outputs
+runs/
+*.weights
+*.mlmodel
+*.tflite
+
+# Datasets
+data/processed/
+data/processed_improved/
+data/raw/
+data/downloaded/
+data/taco_images/
+*.zip
+*.tar.gz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+*.cache
+
+# Core ML
+*.mlpackage
+*.coreml
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Large model files
+*.safetensors
+models/*.pt
+models/*.pth

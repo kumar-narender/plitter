@@ -1,0 +1,13 @@
+names:
+  0: bottle
+  1: can
+  2: plastic_bag
+  3: paper
+  4: cardboard
+  5: cigarette
+  6: food_wrapper
+  7: general_litter
+path: /Users/narenderkumar/aitrash/data/processed_improved
+test: test/images
+train: train/images
+val: val/images
